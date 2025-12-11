@@ -1,0 +1,1 @@
+ /home/kavia/workspace/code-generation/simple-notes-app-185906-185915/mobile_notes_frontend/.dart_tool/flutter_build/60ad64cebc953bec75fb100230e6c09f/native_assets.json: 
